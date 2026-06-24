@@ -1,0 +1,537 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 985 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL TECNICO) Tj
+T*
+T*
+(Manual tecnico) Tj
+T*
+() Tj
+T*
+(Estructura del proyecto) Tj
+T*
+() Tj
+T*
+(    backend/) Tj
+T*
+(      main.py) Tj
+T*
+(      config.py) Tj
+T*
+(      database.py) Tj
+T*
+(      models.py) Tj
+T*
+(      pipeline.py) Tj
+T*
+(      routers/) Tj
+T*
+(      middleware/) Tj
+T*
+(      utils/) Tj
+T*
+() Tj
+T*
+(    frontend/) Tj
+T*
+(      src/) Tj
+T*
+(        api/) Tj
+T*
+(        components/) Tj
+T*
+(        pages/) Tj
+T*
+(        store/) Tj
+T*
+(        types/) Tj
+T*
+() Tj
+T*
+(    docker-compose.yml) Tj
+T*
+() Tj
+T*
+(Backend) Tj
+T*
+() Tj
+T*
+(Framework:) Tj
+T*
+() Tj
+T*
+(    FastAPI) Tj
+T*
+() Tj
+T*
+(Entrada principal:) Tj
+T*
+() Tj
+T*
+(    backend/main.py) Tj
+T*
+() Tj
+T*
+(Configuracion:) Tj
+T*
+() Tj
+T*
+(    backend/config.py) Tj
+T*
+() Tj
+T*
+(Modelos ORM:) Tj
+T*
+() Tj
+T*
+(    backend/database.py) Tj
+T*
+() Tj
+T*
+(Pipeline IA:) Tj
+T*
+() Tj
+T*
+(    backend/pipeline.py) Tj
+T*
+() Tj
+T*
+(Motor IA:) Tj
+T*
+() Tj
+T*
+(    backend/models.py) Tj
+T*
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 1166 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL TECNICO) Tj
+T*
+T*
+() Tj
+T*
+(Frontend) Tj
+T*
+() Tj
+T*
+(Framework:) Tj
+T*
+() Tj
+T*
+(    React + Vite + TypeScript) Tj
+T*
+() Tj
+T*
+(Entrada:) Tj
+T*
+() Tj
+T*
+(    frontend/src/main.tsx) Tj
+T*
+() Tj
+T*
+(Rutas:) Tj
+T*
+() Tj
+T*
+(    frontend/src/App.tsx) Tj
+T*
+() Tj
+T*
+(Cliente API:) Tj
+T*
+() Tj
+T*
+(    frontend/src/api/client.ts) Tj
+T*
+(    frontend/src/api/index.ts) Tj
+T*
+() Tj
+T*
+(Estado global:) Tj
+T*
+() Tj
+T*
+(    frontend/src/store/authStore.ts) Tj
+T*
+(    frontend/src/store/empresaStore.ts) Tj
+T*
+(    frontend/src/store/brandingStore.ts) Tj
+T*
+() Tj
+T*
+(Endpoints principales) Tj
+T*
+() Tj
+T*
+(Autenticacion:) Tj
+T*
+() Tj
+T*
+(    POST /auth/login) Tj
+T*
+(    GET  /auth/me) Tj
+T*
+(    POST /auth/register) Tj
+T*
+(    POST /auth/forgot-password) Tj
+T*
+(    POST /auth/reset-password) Tj
+T*
+() Tj
+T*
+(Empresas:) Tj
+T*
+() Tj
+T*
+(    GET    /empresas/) Tj
+T*
+(    POST   /empresas/) Tj
+T*
+(    PUT    /empresas/{id}) Tj
+T*
+(    DELETE /empresas/{id}) Tj
+T*
+() Tj
+T*
+(Servicios:) Tj
+T*
+() Tj
+T*
+(    GET    /servicios/) Tj
+T*
+(    POST   /servicios/) Tj
+T*
+(    PUT    /servicios/{id}) Tj
+T*
+(    DELETE /servicios/{id}) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1376 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL TECNICO) Tj
+T*
+T*
+() Tj
+T*
+(Oportunidades:) Tj
+T*
+() Tj
+T*
+(    GET /oportunidades/) Tj
+T*
+(    GET /oportunidades/estadisticas) Tj
+T*
+() Tj
+T*
+(Scheduler:) Tj
+T*
+() Tj
+T*
+(    GET  /scheduler/config) Tj
+T*
+(    PUT  /scheduler/config) Tj
+T*
+(    POST /scheduler/ejecutar-ahora) Tj
+T*
+(    GET  /scheduler/estado) Tj
+T*
+() Tj
+T*
+(Notificaciones:) Tj
+T*
+() Tj
+T*
+(    GET    /notificaciones/) Tj
+T*
+(    POST   /notificaciones/) Tj
+T*
+(    PUT    /notificaciones/{id}) Tj
+T*
+(    DELETE /notificaciones/{id}) Tj
+T*
+() Tj
+T*
+(Busqueda SECOP:) Tj
+T*
+() Tj
+T*
+(    GET /secop-search/) Tj
+T*
+(    GET /secop-search/sugerencias) Tj
+T*
+() Tj
+T*
+(Gobernanza:) Tj
+T*
+() Tj
+T*
+(    POST /gobernanza/procesos/previsualizar) Tj
+T*
+(    POST /gobernanza/procesos/liberar) Tj
+T*
+() Tj
+T*
+(Pipeline IA) Tj
+T*
+() Tj
+T*
+(El pipeline se ejecuta desde:) Tj
+T*
+() Tj
+T*
+(    backend/pipeline.py) Tj
+T*
+() Tj
+T*
+(Pasos:) Tj
+T*
+() Tj
+T*
+(Consulta fuentes SECOP configuradas.) Tj
+T*
+(Detecta columnas relevantes.) Tj
+T*
+(Filtra licitaciones abiertas y vigentes.) Tj
+T*
+(Filtra por departamento si aplica.) Tj
+T*
+(Carga servicios activos de la empresa.) Tj
+T*
+(Genera embeddings o vectores locales.) Tj
+T*
+(Calcula similitud.) Tj
+T*
+(Aplica umbral IA.) Tj
+T*
+(Omite duplicados.) Tj
+T*
+(Guarda matches.) Tj
+T*
+(Envia notificaciones si estan configuradas.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1291 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL TECNICO) Tj
+T*
+T*
+() Tj
+T*
+(Configuracion IA) Tj
+T*
+() Tj
+T*
+(Modo local recomendado:) Tj
+T*
+() Tj
+T*
+(    IA_BACKEND=hashing) Tj
+T*
+(    MAX_LICITACIONES_IA=500) Tj
+T*
+() Tj
+T*
+(Este modo no descarga modelos externos.) Tj
+T*
+() Tj
+T*
+(Modo produccion recomendado si hay recursos suficientes:) Tj
+T*
+() Tj
+T*
+(    IA_BACKEND=transformer) Tj
+T*
+(    IA_MODEL_NAME=sentence-transformers/paraphrase-multilingual-mpnet-base-v2) Tj
+T*
+() Tj
+T*
+(Base de datos) Tj
+T*
+() Tj
+T*
+(Tablas principales:) Tj
+T*
+() Tj
+T*
+(- empresas) Tj
+T*
+(- usuarios) Tj
+T*
+(- catalogo_servicios) Tj
+T*
+(- matches_oportunidades) Tj
+T*
+(- config_scheduler) Tj
+T*
+(- destinatarios_notificacion) Tj
+T*
+(- audit_logs) Tj
+T*
+(- liberacion_procesos_log) Tj
+T*
+() Tj
+T*
+(Restriccion de duplicados:) Tj
+T*
+() Tj
+T*
+(    empresa_id + id_proceso_secop) Tj
+T*
+() Tj
+T*
+(Seguridad) Tj
+T*
+() Tj
+T*
+(Medidas implementadas:) Tj
+T*
+() Tj
+T*
+(- JWT Bearer Token.) Tj
+T*
+(- CORS configurable.) Tj
+T*
+(- Rate limiting por IP.) Tj
+T*
+(- Headers de seguridad.) Tj
+T*
+(- Auditoria de acciones relevantes.) Tj
+T*
+(- Documentacion automatica deshabilitada en produccion.) Tj
+T*
+() Tj
+T*
+(Comandos utiles) Tj
+T*
+() Tj
+T*
+(Levantar entorno:) Tj
+T*
+() Tj
+T*
+(    docker compose up -d --build) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 434 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL TECNICO) Tj
+T*
+T*
+(Ver logs:) Tj
+T*
+() Tj
+T*
+(    docker compose logs -f backend) Tj
+T*
+() Tj
+T*
+(Detener:) Tj
+T*
+() Tj
+T*
+(    docker compose down) Tj
+T*
+() Tj
+T*
+(Build frontend:) Tj
+T*
+() Tj
+T*
+(    cd frontend) Tj
+T*
+(    npm.cmd run build) Tj
+T*
+() Tj
+T*
+(Validar backend:) Tj
+T*
+() Tj
+T*
+(    python -m py_compile backend\\config.py backend\\models.py backend\\pipeline.py) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R] /Count 5 >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000001115 00000 n 
+0000001242 00000 n 
+0000002460 00000 n 
+0000002587 00000 n 
+0000004015 00000 n 
+0000004142 00000 n 
+0000005485 00000 n 
+0000005612 00000 n 
+0000006098 00000 n 
+0000006227 00000 n 
+0000006310 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+6361
+%%EOF

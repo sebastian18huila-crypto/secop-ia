@@ -1,0 +1,317 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1427 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL USUARIO) Tj
+T*
+T*
+(Manual de usuario) Tj
+T*
+() Tj
+T*
+(Ingreso al sistema) Tj
+T*
+() Tj
+T*
+(Abrir:) Tj
+T*
+() Tj
+T*
+(    http://localhost:5173) Tj
+T*
+() Tj
+T*
+(Credenciales locales:) Tj
+T*
+() Tj
+T*
+(    admin@practicas.com) Tj
+T*
+(    ClaveLocal123) Tj
+T*
+() Tj
+T*
+(Seleccion de empresa) Tj
+T*
+() Tj
+T*
+(Si el usuario es SUPERADMIN, debe seleccionar una empresa desde el menu lateral) Tj
+T*
+(antes de consultar dashboard, usuarios, servicios o configuracion.) Tj
+T*
+() Tj
+T*
+(Dashboard) Tj
+T*
+() Tj
+T*
+(El dashboard muestra oportunidades detectadas por IA.) Tj
+T*
+() Tj
+T*
+(Acciones disponibles:) Tj
+T*
+() Tj
+T*
+(- Escanear ahora.) Tj
+T*
+(- Filtrar oportunidades por servicio.) Tj
+T*
+(- Filtrar por departamento.) Tj
+T*
+(- Filtrar por score.) Tj
+T*
+(- Abrir detalle de una oportunidad.) Tj
+T*
+(- Ir a SECOP II.) Tj
+T*
+() Tj
+T*
+(El enlace SECOP II abre:) Tj
+T*
+() Tj
+T*
+(    https://community.secop.gov.co/STS/Users/Login/Index?SkinName=CCE) Tj
+T*
+() Tj
+T*
+(Buscar en SECOP II) Tj
+T*
+() Tj
+T*
+(Esta pantalla permite buscar procesos en tiempo real.) Tj
+T*
+() Tj
+T*
+(Los resultados de esta pantalla no se guardan en base de datos.) Tj
+T*
+() Tj
+T*
+(Pasos:) Tj
+T*
+() Tj
+T*
+(Escribir una palabra clave.) Tj
+T*
+(Seleccionar rango de fechas si aplica.) Tj
+T*
+(Elegir limite de resultados.) Tj
+T*
+(Presionar Buscar.) Tj
+T*
+(Presionar SECOP II para abrir la pagina de ingreso a SECOP.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 1298 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL USUARIO) Tj
+T*
+T*
+(Servicios) Tj
+T*
+() Tj
+T*
+(Los servicios son el catalogo usado por la IA para detectar coincidencias.) Tj
+T*
+() Tj
+T*
+(Recomendaciones:) Tj
+T*
+() Tj
+T*
+(- Usar nombres claros.) Tj
+T*
+(- Agregar descripcion si aplica.) Tj
+T*
+(- Mantener activos solo servicios que se quieren comparar.) Tj
+T*
+() Tj
+T*
+(Usuarios) Tj
+T*
+() Tj
+T*
+(Disponible para SUPERADMIN y ADMIN.) Tj
+T*
+() Tj
+T*
+(Permite:) Tj
+T*
+() Tj
+T*
+(- Crear usuario.) Tj
+T*
+(- Asignar rol.) Tj
+T*
+(- Asignar empresa.) Tj
+T*
+(- Activar o desactivar usuarios.) Tj
+T*
+(- Ver u ocultar la contrasena temporal al crear usuarios.) Tj
+T*
+() Tj
+T*
+(Configuracion) Tj
+T*
+() Tj
+T*
+(Disponible para SUPERADMIN y ADMIN.) Tj
+T*
+() Tj
+T*
+(Permite configurar:) Tj
+T*
+() Tj
+T*
+(- Horarios de escaneo automatico.) Tj
+T*
+(- Umbral de similitud IA.) Tj
+T*
+(- Filtro por departamento.) Tj
+T*
+(- Imagen corporativa.) Tj
+T*
+(- Destinatarios de notificacion.) Tj
+T*
+() Tj
+T*
+(Destinatarios de notificacion) Tj
+T*
+() Tj
+T*
+(Cada empresa puede tener destinatarios propios.) Tj
+T*
+() Tj
+T*
+(Campos:) Tj
+T*
+() Tj
+T*
+(- Nombre) Tj
+T*
+(- Correo) Tj
+T*
+(- WhatsApp) Tj
+T*
+(- Recibir Email) Tj
+T*
+(- Recibir WhatsApp) Tj
+T*
+() Tj
+T*
+(Para WhatsApp Colombia se puede escribir:) Tj
+T*
+() Tj
+T*
+(    3123254846) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 615 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(MANUAL USUARIO) Tj
+T*
+T*
+() Tj
+T*
+(El sistema lo guarda como:) Tj
+T*
+() Tj
+T*
+(    573123254846) Tj
+T*
+() Tj
+T*
+(Auditoria) Tj
+T*
+() Tj
+T*
+(Permite revisar acciones relevantes del sistema:) Tj
+T*
+() Tj
+T*
+(- Logins) Tj
+T*
+(- Creacion de usuarios) Tj
+T*
+(- Cambios de configuracion) Tj
+T*
+(- Escaneos manuales) Tj
+T*
+(- Gestion de destinatarios) Tj
+T*
+() Tj
+T*
+(Gobernanza) Tj
+T*
+() Tj
+T*
+(Permite liberar informacion almacenada.) Tj
+T*
+() Tj
+T*
+(Antes de eliminar, el sistema permite previsualizar registros afectados.) Tj
+T*
+() Tj
+T*
+(Usar esta funcion con cuidado.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000001558 00000 n 
+0000001684 00000 n 
+0000003034 00000 n 
+0000003160 00000 n 
+0000003826 00000 n 
+0000003952 00000 n 
+0000004021 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+4070
+%%EOF

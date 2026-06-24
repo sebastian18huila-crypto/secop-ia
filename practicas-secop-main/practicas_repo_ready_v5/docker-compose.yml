@@ -1,0 +1,80 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-practicas}
+      POSTGRES_USER: ${POSTGRES_USER:-practicas}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U practicas -d practicas"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - .env
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      DATABASE_URL: ${DATABASE_URL}
+      SECRET_KEY: ${SECRET_KEY}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:5173,http://localhost:8080}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:5173}
+      EMPRESA_NOMBRE: ${EMPRESA_NOMBRE:-Netthplus}
+      EMPRESA_LOGO_URL: ${EMPRESA_LOGO_URL:-https://www.netthplus.com/wp-content/uploads/2024/03/np-lg.png}
+      EMPRESA_COLOR_PRIMARY: ${EMPRESA_COLOR_PRIMARY:-#f59f1a}
+      EMPRESA_COLOR_SECONDARY: ${EMPRESA_COLOR_SECONDARY:-#57b2e8}
+      SMTP_SERVER: ${SMTP_SERVER:-smtp.gmail.com}
+      SMTP_PORT: ${SMTP_PORT:-465}
+      CORREO_EMISOR: ${CORREO_EMISOR:-}
+      CORREO_CONTRASENA: ${CORREO_CONTRASENA:-}
+      CORREO_RECEPTOR: ${CORREO_RECEPTOR:-}
+      URL_API_WHATSAPP: ${URL_API_WHATSAPP:-https://api.callmebot.com/whatsapp.php}
+      TOKEN_WHATSAPP: ${TOKEN_WHATSAPP:-}
+      TELEFONO_DESTINO_WA: ${TELEFONO_DESTINO_WA:-}
+      WHATSAPP_ALLOWED_HOSTS: ${WHATSAPP_ALLOWED_HOSTS:-api.callmebot.com}
+      SECOP_APP_TOKEN: ${SECOP_APP_TOKEN:-}
+      HF_TOKEN: ${HF_TOKEN:-}
+      HF_HOME: /models/huggingface
+      IA_BACKEND: ${IA_BACKEND:-transformer}
+      IA_MODEL_NAME: ${IA_MODEL_NAME:-sentence-transformers/paraphrase-multilingual-MiniLM_L12-v2}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-60}
+      LOGIN_RATE_LIMIT_PER_MINUTE: ${LOGIN_RATE_LIMIT_PER_MINUTE:-10}
+      MAX_LICITACIONES_IA: ${MAX_LICITACIONES_IA:-2000}
+      ENABLE_SCHEDULER: ${ENABLE_SCHEDULER:-true}
+    ports:
+      - "8000:8000"
+    volumes:
+      - hf_cache:/models/huggingface
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8000}
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      PORT: "8080"
+    ports:
+      - "5173:8080"
+
+volumes:
+  postgres_data:
+  hf_cache:

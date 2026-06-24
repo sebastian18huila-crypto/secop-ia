@@ -1,0 +1,685 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1526 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(ENTREGA PROYECTO) Tj
+T*
+T*
+(Documentacion de entrega - Practicas SECOP Intelligence) Tj
+T*
+() Tj
+T*
+(Resumen del proyecto) Tj
+T*
+() Tj
+T*
+(Practicas SECOP Intelligence es una aplicacion web multiempresa para buscar,) Tj
+T*
+(analizar y gestionar oportunidades de contratacion publicadas en SECOP II.) Tj
+T*
+() Tj
+T*
+(El sistema permite:) Tj
+T*
+() Tj
+T*
+(- Buscar procesos en SECOP II en tiempo real.) Tj
+T*
+(- Ejecutar escaneos automaticos o manuales.) Tj
+T*
+(- Comparar licitaciones contra un catalogo de servicios por empresa.) Tj
+T*
+(- Guardar oportunidades relevantes en una base de datos.) Tj
+T*
+(- Evitar duplicados por empresa y proceso SECOP.) Tj
+T*
+(- Configurar destinatarios de notificacion por email y WhatsApp.) Tj
+T*
+(- Gestionar usuarios, roles, empresas, servicios, branding y auditoria.) Tj
+T*
+() Tj
+T*
+(Tecnologias utilizadas) Tj
+T*
+() Tj
+T*
+(Backend:) Tj
+T*
+() Tj
+T*
+(- Python 3.11) Tj
+T*
+(- FastAPI) Tj
+T*
+(- SQLAlchemy) Tj
+T*
+(- PostgreSQL) Tj
+T*
+(- APScheduler) Tj
+T*
+(- FAISS) Tj
+T*
+(- scikit-learn / sentence-transformers segun configuracion) Tj
+T*
+() Tj
+T*
+(Frontend:) Tj
+T*
+() Tj
+T*
+(- React) Tj
+T*
+(- Vite) Tj
+T*
+(- TypeScript) Tj
+T*
+(- Tailwind CSS) Tj
+T*
+(- React Query) Tj
+T*
+(- Zustand) Tj
+T*
+() Tj
+T*
+(Infraestructura local:) Tj
+T*
+() Tj
+T*
+(- Docker) Tj
+T*
+(- Docker Compose) Tj
+T*
+(- PostgreSQL 16) Tj
+T*
+() Tj
+T*
+(Arquitectura general) Tj
+T*
+() Tj
+T*
+(La aplicacion esta separada en tres servicios:) Tj
+T*
+() Tj
+T*
+(- frontend: interfaz web React/Vite.) Tj
+T*
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 1630 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(ENTREGA PROYECTO) Tj
+T*
+T*
+(- backend: API REST con FastAPI.) Tj
+T*
+(- postgres: base de datos relacional.) Tj
+T*
+() Tj
+T*
+(Flujo principal:) Tj
+T*
+() Tj
+T*
+(El usuario inicia sesion.) Tj
+T*
+(El usuario selecciona o administra una empresa.) Tj
+T*
+(La empresa configura servicios, destinatarios y umbral IA.) Tj
+T*
+(El sistema consulta SECOP II.) Tj
+T*
+(El motor IA compara licitaciones contra servicios activos.) Tj
+T*
+(Los matches se guardan si superan el umbral configurado.) Tj
+T*
+(Se omiten oportunidades ya reportadas anteriormente para la misma empresa.) Tj
+T*
+(Se muestran resultados en dashboard y se notifican por canales configurados.) Tj
+T*
+() Tj
+T*
+(Roles y permisos) Tj
+T*
+() Tj
+T*
+(SUPERADMIN:) Tj
+T*
+() Tj
+T*
+(- Gestiona todas las empresas.) Tj
+T*
+(- Crea usuarios para cualquier empresa.) Tj
+T*
+(- Configura branding, destinatarios, scheduler y gobernanza.) Tj
+T*
+(- Consulta auditoria.) Tj
+T*
+() Tj
+T*
+(ADMIN:) Tj
+T*
+() Tj
+T*
+(- Gestiona usuarios de su empresa.) Tj
+T*
+(- Configura servicios, destinatarios, scheduler y branding de su empresa.) Tj
+T*
+(- Consulta auditoria de su empresa.) Tj
+T*
+() Tj
+T*
+(ANALISTA:) Tj
+T*
+() Tj
+T*
+(- Consulta dashboard.) Tj
+T*
+(- Busca en SECOP.) Tj
+T*
+(- Ejecuta escaneos manuales.) Tj
+T*
+() Tj
+T*
+(VIEWER:) Tj
+T*
+() Tj
+T*
+(- Consulta informacion y oportunidades.) Tj
+T*
+(- No administra configuraciones.) Tj
+T*
+() Tj
+T*
+(Funcionalidades principales) Tj
+T*
+() Tj
+T*
+(Login y autenticacion) Tj
+T*
+() Tj
+T*
+(El sistema usa JWT para autenticar usuarios. Las rutas protegidas requieren) Tj
+T*
+(token Bearer.) Tj
+T*
+() Tj
+T*
+(Empresas) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1499 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(ENTREGA PROYECTO) Tj
+T*
+T*
+(Permite crear y administrar empresas con:) Tj
+T*
+() Tj
+T*
+(- Nombre) Tj
+T*
+(- NIT) Tj
+T*
+(- Dominio) Tj
+T*
+(- Logo) Tj
+T*
+(- Colores corporativos) Tj
+T*
+(- Configuracion SMTP) Tj
+T*
+(- Configuracion WhatsApp) Tj
+T*
+() Tj
+T*
+(Servicios) Tj
+T*
+() Tj
+T*
+(Cada empresa tiene un catalogo de servicios activos. Estos servicios son usados) Tj
+T*
+(por el motor IA para comparar contra licitaciones.) Tj
+T*
+() Tj
+T*
+(Buscar en SECOP) Tj
+T*
+() Tj
+T*
+(La pantalla Buscar en SECOP II consulta procesos en tiempo real. Estos) Tj
+T*
+(resultados no se guardan en base de datos.) Tj
+T*
+() Tj
+T*
+(El boton SECOP II redirecciona a:) Tj
+T*
+() Tj
+T*
+(    https://community.secop.gov.co/STS/Users/Login/Index?SkinName=CCE) Tj
+T*
+() Tj
+T*
+(Dashboard) Tj
+T*
+() Tj
+T*
+(Muestra oportunidades detectadas y guardadas:) Tj
+T*
+() Tj
+T*
+(- Total detectadas) Tj
+T*
+(- Alta prioridad) Tj
+T*
+(- Media prioridad) Tj
+T*
+(- Baja prioridad) Tj
+T*
+(- Filtros por servicio, departamento y score) Tj
+T*
+(- Detalle de cada oportunidad) Tj
+T*
+() Tj
+T*
+(Escaneo IA) Tj
+T*
+() Tj
+T*
+(El escaneo consulta SECOP II, filtra procesos vigentes y compara semanticamente) Tj
+T*
+(cada licitacion contra servicios activos.) Tj
+T*
+() Tj
+T*
+(En local se usa:) Tj
+T*
+() Tj
+T*
+(    IA_BACKEND=hashing) Tj
+T*
+(    MAX_LICITACIONES_IA=500) Tj
+T*
+() Tj
+T*
+(Esto evita depender de descargas externas de Hugging Face durante pruebas) Tj
+T*
+(locales.) Tj
+T*
+() Tj
+T*
+(En produccion puede usarse:) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1425 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(ENTREGA PROYECTO) Tj
+T*
+T*
+() Tj
+T*
+(    IA_BACKEND=transformer) Tj
+T*
+(    IA_MODEL_NAME=sentence-transformers/paraphrase-multilingual-mpnet-base-v2) Tj
+T*
+() Tj
+T*
+(Duplicados) Tj
+T*
+() Tj
+T*
+(El sistema evita reportar oportunidades duplicadas con la clave:) Tj
+T*
+() Tj
+T*
+(    empresa_id + id_proceso_secop) Tj
+T*
+() Tj
+T*
+(Si una oportunidad ya fue reportada para una empresa, no se vuelve a guardar ni) Tj
+T*
+(notificar para esa misma empresa.) Tj
+T*
+() Tj
+T*
+(Notificaciones) Tj
+T*
+() Tj
+T*
+(Los destinatarios se configuran por empresa.) Tj
+T*
+() Tj
+T*
+(Canales soportados:) Tj
+T*
+() Tj
+T*
+(- Email) Tj
+T*
+(- WhatsApp) Tj
+T*
+() Tj
+T*
+(Solo SUPERADMIN y ADMIN pueden administrar destinatarios.) Tj
+T*
+() Tj
+T*
+(Para Colombia, el sistema normaliza numeros como:) Tj
+T*
+() Tj
+T*
+(    3123254846 -> 573123254846) Tj
+T*
+() Tj
+T*
+(Gobernanza) Tj
+T*
+() Tj
+T*
+(Permite previsualizar y eliminar oportunidades guardadas segun filtros:) Tj
+T*
+() Tj
+T*
+(- Fecha) Tj
+T*
+(- Score maximo) Tj
+T*
+(- Servicio) Tj
+T*
+(- Departamento) Tj
+T*
+() Tj
+T*
+(Ejecucion local con Docker) Tj
+T*
+() Tj
+T*
+(Desde la raiz del proyecto:) Tj
+T*
+() Tj
+T*
+(    docker compose up -d --build) Tj
+T*
+() Tj
+T*
+(Servicios:) Tj
+T*
+() Tj
+T*
+(    Frontend: http://localhost:5173) Tj
+T*
+(    Backend:  http://localhost:8000) Tj
+T*
+(    Health:   http://localhost:8000/health) Tj
+T*
+(    Docs:     http://localhost:8000/docs) Tj
+T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1475 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(ENTREGA PROYECTO) Tj
+T*
+T*
+() Tj
+T*
+(Credenciales locales:) Tj
+T*
+() Tj
+T*
+(    admin@practicas.com) Tj
+T*
+(    ClaveLocal123) Tj
+T*
+() Tj
+T*
+(Detener servicios:) Tj
+T*
+() Tj
+T*
+(    docker compose down) Tj
+T*
+() Tj
+T*
+(Documentacion API) Tj
+T*
+() Tj
+T*
+(En desarrollo:) Tj
+T*
+() Tj
+T*
+(    http://localhost:8000/docs) Tj
+T*
+(    http://localhost:8000/redoc) Tj
+T*
+(    http://localhost:8000/openapi.json) Tj
+T*
+() Tj
+T*
+(En produccion, la documentacion automatica se desactiva por seguridad cuando:) Tj
+T*
+() Tj
+T*
+(    ENVIRONMENT=production) Tj
+T*
+() Tj
+T*
+(Si se necesita ver la documentacion en un ambiente de pruebas, usar:) Tj
+T*
+() Tj
+T*
+(    ENVIRONMENT=development) Tj
+T*
+() Tj
+T*
+(Pruebas realizadas) Tj
+T*
+() Tj
+T*
+(Pruebas locales ejecutadas:) Tj
+T*
+() Tj
+T*
+(- Build frontend con npm.cmd run build.) Tj
+T*
+(- Compilacion Python de backend.) Tj
+T*
+(- Docker Compose backend, frontend y PostgreSQL.) Tj
+T*
+(- Health check del backend.) Tj
+T*
+(- Login con superadmin local.) Tj
+T*
+(- Creacion de destinatario de prueba.) Tj
+T*
+(- Escaneo manual filtrado por Huila.) Tj
+T*
+(- Validacion de finalizacion del pipeline IA local.) Tj
+T*
+() Tj
+T*
+(Resultado de prueba de escaneo:) Tj
+T*
+() Tj
+T*
+(    Estado: COMPLETED) Tj
+T*
+(    Departamento: Huila) Tj
+T*
+(    Licitaciones procesadas: 39) Tj
+T*
+(    Tiempo aproximado: 4 segundos) Tj
+T*
+() Tj
+T*
+(Consideraciones para produccion) Tj
+T*
+() Tj
+T*
+(- Usar PostgreSQL administrado.) Tj
+T*
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 1380 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 744 Td
+(ENTREGA PROYECTO) Tj
+T*
+T*
+(- No usar SQLite en produccion.) Tj
+T*
+(- Configurar SECRET_KEY segura.) Tj
+T*
+(- Configurar ALLOWED_ORIGINS con la URL real del frontend.) Tj
+T*
+(- Configurar SMTP si se requieren correos reales.) Tj
+T*
+(- Configurar token WhatsApp si se requieren mensajes reales.) Tj
+T*
+(- Usar IA_BACKEND=transformer si se requiere matching semantico avanzado.) Tj
+T*
+(- Validar capacidad de memoria y CPU si se usa sentence-transformers.) Tj
+T*
+() Tj
+T*
+(Variables principales) Tj
+T*
+() Tj
+T*
+(Backend:) Tj
+T*
+() Tj
+T*
+(    ENVIRONMENT=production) Tj
+T*
+(    DATABASE_URL=postgresql://...) Tj
+T*
+(    SECRET_KEY=clave_segura_de_32_o_mas_caracteres) Tj
+T*
+(    ADMIN_EMAIL=admin@empresa.com) Tj
+T*
+(    ADMIN_PASSWORD=ClaveSeguraProduccion123) Tj
+T*
+(    ALLOWED_ORIGINS=https://frontend.example.com) Tj
+T*
+(    FRONTEND_URL=https://frontend.example.com) Tj
+T*
+(    IA_BACKEND=transformer) Tj
+T*
+(    IA_MODEL_NAME=sentence-transformers/paraphrase-multilingual-mpnet-base-v2) Tj
+T*
+(    UMBRAL_SIMILITUD=0.50) Tj
+T*
+(    SMTP_SERVER=smtp.gmail.com) Tj
+T*
+(    SMTP_PORT=465) Tj
+T*
+(    CORREO_EMISOR=) Tj
+T*
+(    CORREO_CONTRASENA=) Tj
+T*
+(    URL_API_WHATSAPP=https://api.callmebot.com/whatsapp.php) Tj
+T*
+(    TOKEN_WHATSAPP=) Tj
+T*
+() Tj
+T*
+(Frontend:) Tj
+T*
+() Tj
+T*
+(    VITE_API_URL=https://backend.example.com) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 6 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000001657 00000 n 
+0000001784 00000 n 
+0000003466 00000 n 
+0000003593 00000 n 
+0000005144 00000 n 
+0000005271 00000 n 
+0000006748 00000 n 
+0000006875 00000 n 
+0000008403 00000 n 
+0000008532 00000 n 
+0000009965 00000 n 
+0000010094 00000 n 
+0000010184 00000 n 
+trailer
+<< /Size 16 /Root 15 0 R >>
+startxref
+10235
+%%EOF
